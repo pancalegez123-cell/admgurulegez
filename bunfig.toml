@@ -1,5 +1,6 @@
 [install]
-cache = false
+linker = "hoisted"
+backend = "copyfile"
 
 [install.cache]
 disable = true
