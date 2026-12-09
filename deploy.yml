@@ -1,0 +1,12 @@
+name: Deploy to Homedroid
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger a deploy on Homedroid
+        run: |
+          curl --fail-with-body -X POST "http://127.0.0.1:8800/hooks/deploy/admgurulegez?wait=1" \
+            -H "Authorization: Bearer ${{ secrets.hd_d26fd2e90a8c6b329a56c094ed8d5a492b3e1f3002deddb502391bc13c2b277c }}"
