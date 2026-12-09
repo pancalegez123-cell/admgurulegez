@@ -1,0 +1,6 @@
+{
+  "name": "Buku Kerja Guru PAUD",
+  "description": "Aplikasi administrasi guru PAUD berbasis Kurikulum Merdeka dan Pembelajaran Mendalam untuk modul ajar/RPPH, data anak didik, absensi harian, asesmen autentik, rapor narasi semester, arsip dokumentasi Telegram, serta asisten AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

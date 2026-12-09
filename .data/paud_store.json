@@ -1,0 +1,649 @@
+{
+  "preview-teacher": {
+    "profile": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "ownerId": "preview-teacher",
+      "email": "ratna.sari@tkharapan.sch.id",
+      "teacherName": "Ratna Sari, S.Pd.AUD",
+      "schoolName": "TK Harapan Nusantara",
+      "npsn": "20254891",
+      "headmasterName": "Hj. Nurhayati, M.Pd",
+      "classGroup": "Kelompok B (5-6 Tahun)",
+      "activeSemester": "Semester 1 (Ganjil)",
+      "academicYear": "2026/2027",
+      "updatedAt": "2026-11-15T14:29:46.776Z"
+    },
+    "students": [
+      {
+        "id": "11111111-1111-4111-8111-111111111101",
+        "ownerId": "preview-teacher",
+        "fullName": "Arka Pratama Wijaya",
+        "nickname": "Arka",
+        "gender": "L",
+        "birthDate": "2021-03-14",
+        "ageGroup": "5-6 Tahun",
+        "parentName": "Bpk. Hendra Wijaya",
+        "specialNotes": "Suka kegiatan merancang balok dan bertanya cara kerja benda.",
+        "photoFileId": null,
+        "isActive": true,
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111102",
+        "ownerId": "preview-teacher",
+        "fullName": "Naira Azzahra Putri",
+        "nickname": "Naira",
+        "gender": "P",
+        "birthDate": "2021-06-22",
+        "ageGroup": "5-6 Tahun",
+        "parentName": "Ibu Dewi Lestari",
+        "specialNotes": "Alergi kacang tanah; ekspresif saat menggambar dan bercerita.",
+        "photoFileId": null,
+        "isActive": true,
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111103",
+        "ownerId": "preview-teacher",
+        "fullName": "Bima Sakti Nugroho",
+        "nickname": "Bima",
+        "gender": "L",
+        "birthDate": "2021-01-09",
+        "ageGroup": "5-6 Tahun",
+        "parentName": "Ibu Rina Kartika",
+        "specialNotes": "Aktif secara motorik; senang memimpin barisan senam pagi.",
+        "photoFileId": null,
+        "isActive": true,
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111104",
+        "ownerId": "preview-teacher",
+        "fullName": "Keisya Maharani",
+        "nickname": "Keisya",
+        "gender": "P",
+        "birthDate": "2021-08-05",
+        "ageGroup": "5-6 Tahun",
+        "parentName": "Bpk. Ahmad Fauzi",
+        "specialNotes": "Tenang, teliti menyusun bahan alam dan suka membantu teman.",
+        "photoFileId": null,
+        "isActive": true,
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111105",
+        "ownerId": "preview-teacher",
+        "fullName": "Damar Langit Kusuma",
+        "nickname": "Damar",
+        "gender": "L",
+        "birthDate": "2021-05-19",
+        "ageGroup": "5-6 Tahun",
+        "parentName": "Ibu Sari Kusuma",
+        "specialNotes": "Perlu dorongan lembut saat berbicara di depan kelompok besar.",
+        "photoFileId": null,
+        "isActive": true,
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "11111111-1111-4111-8111-111111111106",
+        "ownerId": "preview-teacher",
+        "fullName": "Talita Humaira",
+        "nickname": "Talita",
+        "gender": "P",
+        "birthDate": "2021-04-28",
+        "ageGroup": "5-6 Tahun",
+        "parentName": "Ibu Melati Anggraini",
+        "specialNotes": "Gemar merawat tanaman di sudut kebun sekolah.",
+        "photoFileId": null,
+        "isActive": true,
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      }
+    ],
+    "attendance": [
+      {
+        "id": "55555555-5555-4555-8555-555555555501",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111101",
+        "date": "2026-11-15",
+        "status": "hadir",
+        "arrivalNote": "Datang ceria membawa daun kering untuk proyek kolase.",
+        "updatedAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555502",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111102",
+        "date": "2026-11-15",
+        "status": "hadir",
+        "arrivalNote": "Langsung menyapa teman dan merapikan sepatu di rak.",
+        "updatedAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555503",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111103",
+        "date": "2026-11-15",
+        "status": "hadir",
+        "arrivalNote": "Bersemangat bercerita tentang jembatan yang dilewati pagi ini.",
+        "updatedAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555504",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111104",
+        "date": "2026-11-15",
+        "status": "hadir",
+        "arrivalNote": "Masuk kelas dengan tenang dan ikut menyiram tanaman.",
+        "updatedAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555505",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111105",
+        "date": "2026-11-15",
+        "status": "izin",
+        "arrivalNote": "Izin mengantar nenek ke dokter (pesan WhatsApp Ibu Sari).",
+        "updatedAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "55555555-5555-4555-8555-555555555506",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111106",
+        "date": "2026-11-15",
+        "status": "hadir",
+        "arrivalNote": "Hadir tepat waktu dengan botol minum terisi.",
+        "updatedAt": "2026-11-15T14:29:46.776Z"
+      }
+    ],
+    "modules": [
+      {
+        "id": "22222222-2222-4222-8222-222222222201",
+        "ownerId": "preview-teacher",
+        "title": "Aku Sayang Bumi: Kupu-Kupu & Daun di Halaman Sekolah",
+        "subtopic": "Keanekaragaman Daun Kering dan Sayap Serangga",
+        "ageGroup": "5-6 Tahun",
+        "weekLabel": "Pekan 6",
+        "dateRange": "2026-11-11 s.d. 2026-11-15",
+        "dplDimensions": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME",
+          "Kreativitas",
+          "Penalaran Kritis",
+          "Komunikasi"
+        ],
+        "cpElements": [
+          "Nilai Agama dan Budi Pekerti",
+          "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni"
+        ],
+        "learningObjectives": [
+          "Anak menunjukkan rasa syukur dan kepedulian merawat makhluk hidup ciptaan Tuhan di sekitar sekolah.",
+          "Anak mengamati perbedaan bentuk, warna, dan tekstur daun serta mengelompokkannya berdasarkan pola.",
+          "Anak mengekspresikan imajinasi melalui karya kolase bahan alam secara mandiri."
+        ],
+        "pedagogyModel": "Eksplorasi Bahan Alam (Loose Parts) & Proyek Kolase",
+        "materials": "Daun kering berbagai ukuran dan warna, ranting kecil, kertas gambar krem, lem pati aman anak, kaca pembesar, krayon lilin.",
+        "sparkQuestions": "Mengapa warna daun yang jatuh berbeda-beda? Bagaimana cara kita menyusun daun agar menyerupai sayap kupu-kupu tanpa memetik daun yang masih hidup?",
+        "openingSteps": "Berkesadaran (Mindful): Guru mengajak anak duduk melingkar di teras kelas, menarik napas perlahan sambil mendengarkan suara angin dan burung. Guru memantik rasa syukur atas alam, lalu berjalan mengamati daun gugur di halaman.",
+        "coreUnderstand": "Memahami: Anak mengamati bentuk tulang daun dengan kaca pembesar, membandingkan daun kering yang rapuh dan daun segar, serta berdiskusi mengapa kita hanya mengambil daun yang sudah gugur.",
+        "coreApply": "Mengaplikasi: Di meja karya, anak memilih daun kering, menyusun pola simetris sayap kupu-kupu di atas kertas, menempelkannya dengan hati-hati, dan menambahkan latar taman sesuai gagasannya.",
+        "coreReflect": "Merefleksi: Anak diajak menceritakan bagian karya yang paling disukai, tantangan saat menempel ranting antena, serta perasaannya setelah menjaga tanaman tidak rusak.",
+        "closingSteps": "Anak merapikan peralatan karya bersama-sama, mencuci tangan, dan menyanyikan lagu syukur sebelum pulang.",
+        "assessmentPlan": "Catatan anekdot saat anak mengamati daun, ceklis kemampuan mengelompokkan pola simetris, dan dokumentasi foto hasil karya kolase.",
+        "createdAt": "2026-11-15T14:29:46.776Z",
+        "updatedAt": "2026-11-15T14:29:46.776Z",
+        "dailyPlans": [
+          {
+            "dayKey": "senin",
+            "dayLabel": "Senin",
+            "focusType": "topik_utama",
+            "activityTitle": "Keanekaragaman Daun Kering dan Sayap Serangga",
+            "materials": "Daun kering berbagai ukuran dan warna, ranting kecil, kertas gambar krem, lem pati aman anak, kaca pembesar, krayon lilin.",
+            "sparkQuestions": "Mengapa warna daun yang jatuh berbeda-beda? Bagaimana cara kita menyusun daun agar menyerupai sayap kupu-kupu tanpa memetik daun yang masih hidup?",
+            "openingSteps": "Berkesadaran (Mindful): Guru mengajak anak duduk melingkar di teras kelas, menarik napas perlahan sambil mendengarkan suara angin dan burung. Guru memantik rasa syukur atas alam, lalu berjalan mengamati daun gugur di halaman.",
+            "coreUnderstand": "Memahami: Anak mengamati bentuk tulang daun dengan kaca pembesar, membandingkan daun kering yang rapuh dan daun segar, serta berdiskusi mengapa kita hanya mengambil daun yang sudah gugur.",
+            "coreApply": "Mengaplikasi: Di meja karya, anak memilih daun kering, menyusun pola simetris sayap kupu-kupu di atas kertas, menempelkannya dengan hati-hati, dan menambahkan latar taman sesuai gagasannya.",
+            "coreReflect": "Merefleksi: Anak diajak menceritakan bagian karya yang paling disukai, tantangan saat menempel ranting antena, serta perasaannya setelah menjaga tanaman tidak rusak.",
+            "closingSteps": "Anak merapikan peralatan karya bersama-sama, mencuci tangan, dan menyanyikan lagu syukur sebelum pulang.",
+            "homeHabitNote": ""
+          },
+          {
+            "dayKey": "selasa",
+            "dayLabel": "Selasa",
+            "focusType": "eksperimen_sains",
+            "activityTitle": "",
+            "materials": "",
+            "sparkQuestions": "",
+            "openingSteps": "",
+            "coreUnderstand": "",
+            "coreApply": "",
+            "coreReflect": "",
+            "closingSteps": "",
+            "homeHabitNote": ""
+          },
+          {
+            "dayKey": "rabu",
+            "dayLabel": "Rabu",
+            "focusType": "motorik",
+            "activityTitle": "",
+            "materials": "",
+            "sparkQuestions": "",
+            "openingSteps": "",
+            "coreUnderstand": "",
+            "coreApply": "",
+            "coreReflect": "",
+            "closingSteps": "",
+            "homeHabitNote": ""
+          },
+          {
+            "dayKey": "kamis",
+            "dayLabel": "Kamis",
+            "focusType": "kreativitas",
+            "activityTitle": "",
+            "materials": "",
+            "sparkQuestions": "",
+            "openingSteps": "",
+            "coreUnderstand": "",
+            "coreApply": "",
+            "coreReflect": "",
+            "closingSteps": "",
+            "homeHabitNote": ""
+          },
+          {
+            "dayKey": "sabtu",
+            "dayLabel": "Sabtu",
+            "focusType": "hafalan_doa",
+            "activityTitle": "",
+            "materials": "",
+            "sparkQuestions": "",
+            "openingSteps": "",
+            "coreUnderstand": "",
+            "coreApply": "",
+            "coreReflect": "",
+            "closingSteps": "",
+            "homeHabitNote": ""
+          }
+        ]
+      },
+      {
+        "id": "22222222-2222-4222-8222-222222222202",
+        "ownerId": "preview-teacher",
+        "title": "Jembatan Kuat untuk Kota Kecil Kita",
+        "subtopic": "Eksplorasi Keseimbangan Balok & Sungai Batu Kali",
+        "ageGroup": "5-6 Tahun",
+        "weekLabel": "Pekan 7",
+        "dateRange": "2026-11-15 s.d. 2026-11-19",
+        "dplDimensions": [
+          "Kolaborasi",
+          "Penalaran Kritis",
+          "Kreativitas",
+          "Komunikasi"
+        ],
+        "cpElements": [
+          "Jati Diri",
+          "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni"
+        ],
+        "learningObjectives": [
+          "Anak mampu bekerja sama berbagi peran dan ruang saat membangun konstruksi bersama teman.",
+          "Anak menguji keseimbangan dan kekuatan rancangan jembatan balok menggunakan beban mainan.",
+          "Anak mengomunikasikan ide perbaikan konstruksi ketika bangunan mudah roboh."
+        ],
+        "pedagogyModel": "Sentra Balok & Rekayasa STEAM Sederhana",
+        "materials": "Balok unit kayu, papan landai, batu kali halus, figur orang kayu, penggaris kayu, kartu gambar berbagai jenis jembatan.",
+        "sparkQuestions": "Bagaimana agar jembatan kita cukup lebar dan kuat dilewati dua mobil mainan tanpa jatuh ke sungai batu?",
+        "openingSteps": "Berkesadaran (Mindful): Anak mengamati foto jembatan gantung dan jembatan lengkung, lalu menyepakati aturan main aman dan saling menghargai di sentra balok.",
+        "coreUnderstand": "Memahami: Anak membandingkan tiang penyangga yang rapat dan renggang, serta memperkirakan panjang papan kayu untuk menyeberangi bentang sungai batu.",
+        "coreApply": "Mengaplikasi: Dalam kelompok kecil berdua/bertiga, anak menyusun sungai dari batu kali, mendirikan pilar balok, memasang papan landai, dan menguji kekuatannya dengan figur kayu.",
+        "coreReflect": "Merefleksi: Guru mengundang setiap kelompok menceritakan bagian yang sempat runtuh dan cara mereka memperbaikinya bersama teman.",
+        "closingSteps": "Foto berseri proses pembangunan jembatan, pengembalian balok sesuai bentuknya di rak, dan doa penutup.",
+        "assessmentPlan": "Foto berseri proyek konstruksi, catatan anekdot interaksi kolaborasi, dan ceklis pemecahan masalah rekayasa.",
+        "createdAt": "2026-11-15T14:29:46.776Z",
+        "updatedAt": "2026-11-15T14:29:46.776Z",
+        "dailyPlans": [
+          {
+            "dayKey": "senin",
+            "dayLabel": "Senin",
+            "focusType": "topik_utama",
+            "activityTitle": "Eksplorasi Keseimbangan Balok & Sungai Batu Kali",
+            "materials": "Balok unit kayu, papan landai, batu kali halus, figur orang kayu, penggaris kayu, kartu gambar berbagai jenis jembatan.",
+            "sparkQuestions": "Bagaimana agar jembatan kita cukup lebar dan kuat dilewati dua mobil mainan tanpa jatuh ke sungai batu?",
+            "openingSteps": "Berkesadaran (Mindful): Anak mengamati foto jembatan gantung dan jembatan lengkung, lalu menyepakati aturan main aman dan saling menghargai di sentra balok.",
+            "coreUnderstand": "Memahami: Anak membandingkan tiang penyangga yang rapat dan renggang, serta memperkirakan panjang papan kayu untuk menyeberangi bentang sungai batu.",
+            "coreApply": "Mengaplikasi: Dalam kelompok kecil berdua/bertiga, anak menyusun sungai dari batu kali, mendirikan pilar balok, memasang papan landai, dan menguji kekuatannya dengan figur kayu.",
+            "coreReflect": "Merefleksi: Guru mengundang setiap kelompok menceritakan bagian yang sempat runtuh dan cara mereka memperbaikinya bersama teman.",
+            "closingSteps": "Foto berseri proses pembangunan jembatan, pengembalian balok sesuai bentuknya di rak, dan doa penutup.",
+            "homeHabitNote": ""
+          },
+          {
+            "dayKey": "selasa",
+            "dayLabel": "Selasa",
+            "focusType": "eksperimen_sains",
+            "activityTitle": "",
+            "materials": "",
+            "sparkQuestions": "",
+            "openingSteps": "",
+            "coreUnderstand": "",
+            "coreApply": "",
+            "coreReflect": "",
+            "closingSteps": "",
+            "homeHabitNote": ""
+          },
+          {
+            "dayKey": "rabu",
+            "dayLabel": "Rabu",
+            "focusType": "motorik",
+            "activityTitle": "",
+            "materials": "",
+            "sparkQuestions": "",
+            "openingSteps": "",
+            "coreUnderstand": "",
+            "coreApply": "",
+            "coreReflect": "",
+            "closingSteps": "",
+            "homeHabitNote": ""
+          },
+          {
+            "dayKey": "kamis",
+            "dayLabel": "Kamis",
+            "focusType": "kreativitas",
+            "activityTitle": "",
+            "materials": "",
+            "sparkQuestions": "",
+            "openingSteps": "",
+            "coreUnderstand": "",
+            "coreApply": "",
+            "coreReflect": "",
+            "closingSteps": "",
+            "homeHabitNote": ""
+          },
+          {
+            "dayKey": "sabtu",
+            "dayLabel": "Sabtu",
+            "focusType": "hafalan_doa",
+            "activityTitle": "",
+            "materials": "",
+            "sparkQuestions": "",
+            "openingSteps": "",
+            "coreUnderstand": "",
+            "coreApply": "",
+            "coreReflect": "",
+            "closingSteps": "",
+            "homeHabitNote": ""
+          }
+        ]
+      }
+    ],
+    "assessments": [
+      {
+        "id": "44444444-4444-4444-8444-444444444401",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111102",
+        "moduleId": "22222222-2222-4222-8222-222222222201",
+        "semester": "Semester 1 (Ganjil)",
+        "observedDate": "2026-11-13",
+        "instrumentType": "hasil_karya",
+        "cpElement": "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni",
+        "dplDimensions": [
+          "Kreativitas",
+          "Keimanan dan Ketakwaan terhadap Tuhan YME"
+        ],
+        "title": "Kolase Kupu-Kupu Daun Gugur",
+        "observationNotes": "Naira memilih 10 helai daun kering berbagai warna dari keranjang bahan alam. Ia menyusun sayap kiri dan kanan secara simetris, lalu menggambar matahari tersenyum dan bunga di bagian bawah dengan krayon.",
+        "childQuote": "\"Bu Guru, ini kupu-kupunya tidak dipetik daunnya, semua jatuh sendiri dari pohon. Sayapnya kanan dan kiri harus sama besar biar bisa terbang tinggi.\"",
+        "checklistStatus": "",
+        "teacherAnalysis": "Naira menunjukkan pemahaman konsep simetri sederhana, kreativitas memadukan bahan alam dengan krayon, serta kepedulian menjaga tumbuhan sebagai wujud syukur.",
+        "attachmentFileIds": [
+          "33333333-3333-4333-8333-333333333301"
+        ],
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444402",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111101",
+        "moduleId": "22222222-2222-4222-8222-222222222202",
+        "semester": "Semester 1 (Ganjil)",
+        "observedDate": "2026-11-14",
+        "instrumentType": "foto_berseri",
+        "cpElement": "Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, dan Seni",
+        "dplDimensions": [
+          "Kolaborasi",
+          "Penalaran Kritis"
+        ],
+        "title": "Membangun Jembatan Penyeberangan Sungai Batu",
+        "observationNotes": "Arka bersama Talita merancang jembatan penghubung dua sisi tikar. Ketika papan tengah miring, Arka menambahkan dua balok silinder di bawah ujung papan agar sejajar dan stabil.",
+        "childQuote": "\"Talita, taruh batunya di tengah sungai saja biar tiang kayunya tidak goyang waktu dilewati orang-orangan.\"",
+        "checklistStatus": "",
+        "teacherAnalysis": "Arka menunjukkan penalaran sebab-akibat dalam rekayasa sederhana dan mampu berkolaborasi secara positif dengan teman.",
+        "attachmentFileIds": [
+          "33333333-3333-4333-8333-333333333302"
+        ],
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444403",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111106",
+        "moduleId": "22222222-2222-4222-8222-222222222202",
+        "semester": "Semester 1 (Ganjil)",
+        "observedDate": "2026-11-14",
+        "instrumentType": "anekdot",
+        "cpElement": "Jati Diri",
+        "dplDimensions": [
+          "Kolaborasi",
+          "Komunikasi"
+        ],
+        "title": "Berbagi Peran saat Mengatur Batu Sungai",
+        "observationNotes": "Di sentra balok pukul 09.15, Talita melihat Damar ragu bergabung. Talita menyodorkan wadah batu kali dan berkata lembut agar Damar menata tepi sungai sementara ia dan Arka memasang jalan landai.",
+        "childQuote": "\"Damar bantu susun batu sebelah sini ya, nanti jembatan kita punya taman sungai yang rapi.\"",
+        "checklistStatus": "",
+        "teacherAnalysis": "Talita menampilkan empati, inisiatif inklusif mengajak teman bermain, dan komunikasi asertif.",
+        "attachmentFileIds": [],
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444404",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111101",
+        "moduleId": "22222222-2222-4222-8222-222222222201",
+        "semester": "Semester 1 (Ganjil)",
+        "observedDate": "2026-11-12",
+        "instrumentType": "ceklis",
+        "cpElement": "Nilai Agama dan Budi Pekerti",
+        "dplDimensions": [
+          "Keimanan dan Ketakwaan terhadap Tuhan YME"
+        ],
+        "title": "Tidak memetik daun hidup dan bersyukur saat pengamatan alam",
+        "observationNotes": "Arka mengingatkan teman kelompoknya agar hanya mengambil daun cokelat dan kuning yang sudah jatuh di tanah.",
+        "childQuote": "\"Kasihan pohonnya kalau dipetik, nanti tidak bisa bernapas.\"",
+        "checklistStatus": "Muncul",
+        "teacherAnalysis": "Konsisten menunjukkan sikap menyayangi tumbuhan di lingkungan sekolah.",
+        "attachmentFileIds": [],
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "44444444-4444-4444-8444-444444444405",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111101",
+        "moduleId": "22222222-2222-4222-8222-222222222201",
+        "semester": "Semester 1 (Ganjil)",
+        "observedDate": "2026-11-13",
+        "instrumentType": "anekdot",
+        "cpElement": "Jati Diri",
+        "dplDimensions": [
+          "Kemandirian",
+          "Kesehatan"
+        ],
+        "title": "Merapikan Alat Lem dan Mencuci Tangan Mandiri",
+        "observationNotes": "Seusai kegiatan kolase, Arka menutup kembali botol lem hingga berbunyi klik, membuang sisa remahan daun ke komposter, lalu mencuci tangan dengan sabun sesuai urutan 6 langkah.",
+        "childQuote": "",
+        "checklistStatus": "",
+        "teacherAnalysis": "Kemandirian merawat alat main serta kesadaran menjaga kebersihan diri sudah berkembang baik.",
+        "attachmentFileIds": [],
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      }
+    ],
+    "reports": [
+      {
+        "id": "66666666-6666-4666-8666-666666666601",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111101",
+        "semester": "Semester 1 (Ganjil)",
+        "academicYear": "2026/2027",
+        "narrativeAgama": "Pada semester ini, Ananda Arka menunjukkan ketertarikan dan kepedulian yang hangat terhadap ciptaan Tuhan di lingkungan sekitar. Saat kegiatan eksplorasi halaman sekolah, Arka dengan penuh kesadaran mengingatkan teman-temannya untuk tidak memetik daun yang masih hidup dan hanya memanfaatkan daun yang telah gugur. Kebiasaan berdoa sebelum dan sesudah kegiatan juga dilakukan Arka dengan tenang.",
+        "narrativeJatiDiri": "Arka memperlihatkan kemandirian dan tanggung jawab diri yang berkembang baik selama berkegiatan di kelas. Ia terbiasa merapikan kembali peralatan main seperti botol lem dan balok kayu ke tempat semula, serta menjaga kebersihan tangan seusai berkarya. Dalam interaksi sosial, Arka mampu bekerja sama dan berdiskusi secara konstruktif bersama teman kelompoknya.",
+        "narrativeLiterasiSteam": "Dalam aspek Literasi dan STEAM, Arka sangat menonjol pada kegiatan rekayasa konstruksi dan pemecahan masalah sederhana. Saat merancang jembatan balok melintasi sungai batu, ia mampu mengidentifikasi ketidakseimbangan papan landai dan berinisiatif menambah penyangga silinder agar jembatan berdiri stabil. Kemampuannya menyampaikan alasan dan gagasan kepada teman pun terdengar runtut.",
+        "reflectionParents": "Ayah dan Bunda dapat terus memupuk rasa ingin tahu Arka di rumah dengan mengajaknya merakit benda sederhana dari bahan daur ulang (kardus, tutup botol) sambil berdiskusi tentang keseimbangan dan kekuatan benda.",
+        "status": "draf",
+        "updatedAt": "2026-11-15T14:29:46.776Z"
+      }
+    ],
+    "files": [
+      {
+        "id": "33333333-3333-4333-8333-333333333301",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111102",
+        "moduleId": "22222222-2222-4222-8222-222222222201",
+        "assessmentId": "44444444-4444-4444-8444-444444444401",
+        "category": "hasil_karya",
+        "fileName": "kolase_kupu_kupu_naira.jpg",
+        "mimeType": "image/jpeg",
+        "fileSize": 284120,
+        "storageProvider": "preview_local",
+        "telegramFileId": null,
+        "telegramMessageId": null,
+        "localPath": "sample:kolase-daun",
+        "caption": "Hasil Karya Kolase Kupu-Kupu Daun Gugur — Naira Azzahra Putri",
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      },
+      {
+        "id": "33333333-3333-4333-8333-333333333302",
+        "ownerId": "preview-teacher",
+        "studentId": "11111111-1111-4111-8111-111111111101",
+        "moduleId": "22222222-2222-4222-8222-222222222202",
+        "assessmentId": "44444444-4444-4444-8444-444444444402",
+        "category": "foto_berseri",
+        "fileName": "proyek_jembatan_balok_arka_talita.jpg",
+        "mimeType": "image/jpeg",
+        "fileSize": 312450,
+        "storageProvider": "preview_local",
+        "telegramFileId": null,
+        "telegramMessageId": null,
+        "localPath": "sample:balok-jembatan",
+        "caption": "Foto Berseri Proyek Jembatan Balok & Sungai Batu — Arka & Talita",
+        "createdAt": "2026-11-15T14:29:46.776Z"
+      }
+    ],
+    "worshipItems": [
+      {
+        "id": "77777777-7777-4777-8777-777777777701",
+        "ownerId": "preview-teacher",
+        "category": "sholat",
+        "title": "Gerakan & Urutan Wudhu",
+        "targetNote": "Membasuh muka, tangan, mengusap kepala, dan kaki secara berurutan.",
+        "sortOrder": 1,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777702",
+        "ownerId": "preview-teacher",
+        "category": "sholat",
+        "title": "Praktik Sholat Dhuha",
+        "targetNote": "Mengikuti takbir, ruku, sujud, duduk di antara dua sujud, dan salam.",
+        "sortOrder": 2,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777703",
+        "ownerId": "preview-teacher",
+        "category": "sholat",
+        "title": "Tertib Sholat Berjamaah",
+        "targetNote": "Merapikan shaf, tenang saat shalat, dan tidak mengganggu teman.",
+        "sortOrder": 3,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777704",
+        "ownerId": "preview-teacher",
+        "category": "sholat",
+        "title": "Bacaan Niat, Al-Fatihah & Doa Iftitah Pendek",
+        "targetNote": "Melafalkan bacaan utama sholat dengan suara lembut dan jelas.",
+        "sortOrder": 4,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777705",
+        "ownerId": "preview-teacher",
+        "category": "doa",
+        "title": "Doa Sebelum & Sesudah Makan",
+        "targetNote": "Hafal doa sebelum makan serta doa syukur sesudah makan.",
+        "sortOrder": 5,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777706",
+        "ownerId": "preview-teacher",
+        "category": "doa",
+        "title": "Doa untuk Kedua Orang Tua",
+        "targetNote": "Melafalkan Rabbighfirli waliwalidayya warhamhuma dengan khusyuk.",
+        "sortOrder": 6,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777707",
+        "ownerId": "preview-teacher",
+        "category": "doa",
+        "title": "Doa Sebelum & Bangun Tidur",
+        "targetNote": "Menghafal Bismika Allahumma ahya wa bismika amut dan doa bangun tidur.",
+        "sortOrder": 7,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777708",
+        "ownerId": "preview-teacher",
+        "category": "doa",
+        "title": "Doa Masuk & Keluar Kelas / Masjid",
+        "targetNote": "Membiasakan langkah kanan dan doa masuk/keluar ruangan.",
+        "sortOrder": 8,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777709",
+        "ownerId": "preview-teacher",
+        "category": "doa",
+        "title": "Doa Keluar Rumah & Naik Kendaraan",
+        "targetNote": "Melafalkan Bismillahi tawakkaltu alallah sebelum bepergian.",
+        "sortOrder": 9,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777710",
+        "ownerId": "preview-teacher",
+        "category": "hafalan",
+        "title": "Hafalan Surat Al-Fatihah & An-Nas",
+        "targetNote": "Melafalkan ayat pendek secara bertahap dengan bimbingan atau mandiri.",
+        "sortOrder": 10,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      },
+      {
+        "id": "77777777-7777-4777-8777-777777777711",
+        "ownerId": "preview-teacher",
+        "category": "hafalan",
+        "title": "Hafalan Hadits Kasih Sayang & Kebersihan",
+        "targetNote": "Mengingat potongan hadits pendek beserta pesan kebaikannya.",
+        "sortOrder": 11,
+        "isActive": true,
+        "createdAt": "2026-12-05T08:06:47.898Z"
+      }
+    ],
+    "worshipRecords": []
+  }
+}
